@@ -758,9 +758,11 @@
     }
       
 
-      /* ================================
-       Smooth Scroller And Title Animation Js Start
-    ================================ */
+     /* ================================
+         Smooth Scroller And Title Animation Js Start
+     ================================ */
+     let smoother;
+
     if ($('#smooth-wrapper').length && $('#smooth-content').length) {
         gsap.registerPlugin(ScrollTrigger, ScrollSmoother, SplitText);
 
@@ -768,7 +770,7 @@
             nullTargetWarn: false,
         });
 
-        let smoother = ScrollSmoother.create({
+        smoother = ScrollSmoother.create({
             wrapper: "#smooth-wrapper",
             content: "#smooth-content",
             smooth: 2,
@@ -778,6 +780,28 @@
             ignoreMobileResize: true,
         });
     }
+
+    $('.js-contact-form-link').on('click', function(event) {
+        if (!window.location.pathname.endsWith('/contact.php')) {
+            return;
+        }
+
+        const contactForm = document.getElementById('contact-form');
+
+        if (!contactForm) {
+            return;
+        }
+
+        event.preventDefault();
+        window.history.replaceState(null, '', '#contact-form');
+
+        if (smoother) {
+            smoother.scrollTo(contactForm, true, 'top 110px');
+            return;
+        }
+
+        contactForm.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
 
     /* ================================
        Text Anim Js Start

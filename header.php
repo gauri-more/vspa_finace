@@ -157,7 +157,7 @@ Pune - 412301
                  <div class="header-top-wrapper">
                     <p class="text">
                    
-For Your  &amp; Finacial Needs. <a href="contact.php" class="icon"> Let’s Talk <img src="assets/img/talk.svg" alt=""></a>
+For Your  &amp; Finacial Needs. <a href="contact.php#contact-form" class="icon js-contact-form-link"> Let’s Talk <img src="assets/img/talk.svg" alt=""></a>
                     </p>
                     <ul class="contact-list">
                         <li>
@@ -224,7 +224,7 @@ For Your  &amp; Finacial Needs. <a href="contact.php" class="icon"> Let’s Talk
                             <a href="#" class="main-header__search search-toggler">
                                 <i class="fa-regular fa-magnifying-glass"></i>
                             </a>
-                            <a href="contact.php" class="theme-btn">
+                            <a href="contact.php#contact-form" class="theme-btn js-contact-form-link">
                                 <span class="btn-arrow-left"> <i class="fa-solid fa-arrow-up-right"></i> </span>
                                 <span class="btn-title">Get In Touch</span>
                                 <span class="btn-arrow-right"> <i class="fa-solid fa-arrow-up-right"></i> </span>

@@ -375,9 +375,11 @@ Responsive
 /* =========================================
    HERO SLIDER
 ========================================= */
+
 .hero-11 .hero-height {
     padding: 200px 0 150px;
 }
+
 .hero-section-11 .hero-height {
     position: relative;
     display: flex;
@@ -386,10 +388,11 @@ Responsive
     overflow: hidden;
 }
 
+/* Remove curved shape */
 .hero-section-11 .banner-active {
     position: relative;
     overflow: hidden;
-    clip-path: ellipse(115% 100% at 50% 0%);
+    clip-path: none;
 }
 
 .hero-section-11 .hero-bg {
@@ -397,7 +400,6 @@ Responsive
     inset: 0;
     width: 100%;
     height: 100%;
-
     background-repeat: no-repeat;
     background-size: cover;
     background-position: center;
@@ -409,7 +411,13 @@ Responsive
     position: absolute;
     inset: 0;
     content: "";
-    background: linear-gradient(90deg, rgba(3, 12, 22, 0.92) 0%, rgba(3, 12, 22, 0.76) 38%, rgba(3, 12, 22, 0.18) 72%, rgba(3, 12, 22, 0.04) 100%);
+    background: linear-gradient(
+        90deg,
+        rgba(3, 12, 22, 0.92) 0%,
+        rgba(3, 12, 22, 0.76) 38%,
+        rgba(3, 12, 22, 0.18) 72%,
+        rgba(3, 12, 22, 0.04) 100%
+    );
 }
 
 .hero-section-11 .swiper-slide-active .hero-bg {
@@ -511,7 +519,13 @@ Responsive
     opacity: 1;
 }
 
+
+/* =========================================
+   MOBILE
+========================================= */
+
 @media (max-width: 767px) {
+
     .hero-section-11 .hero-height {
         min-height: 580px;
     }
@@ -520,8 +534,9 @@ Responsive
         background-position: 62% center;
     }
 
+    /* Keep slider rectangular on mobile */
     .hero-section-11 .banner-active {
-        clip-path: ellipse(145% 100% at 50% 0%);
+        clip-path: none;
     }
 
     .hero-section-11 .hero-slide-content h1 {

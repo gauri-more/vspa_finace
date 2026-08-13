@@ -164,34 +164,29 @@
        Banner Active Js Start
     ================================ */
 
- if ($('.banner-active').length > 0) {
-    const bannerActive = new Swiper(".banner-active", {
-        speed: 2000,
-        loop: true,
-        slidesPerView: 1,
-        effect: 'fade',
+       if($('.banner-active').length > 0) {
+            const bannerActive = new Swiper(".banner-active", {
+                speed: 900,
+                loop: true,
+                slidesPerView: 1,
+                effect: 'slide',
+                autoplay: {
+                    delay: 5500,
+                    disableOnInteraction: false,
+                    pauseOnMouseEnter: true,
+                    reverseDirection: true,
+                },
+                navigation: {
+                    nextEl: ".hero-section-11 .array-next",
+                    prevEl: ".hero-section-11 .array-prev",
+                },
+                pagination: {
+                    el: ".hero-section-11 .swiper-pagination",
+                    clickable: true,
+                },
+            });
+        }
 
-        fadeEffect: {
-            crossFade: true
-        },
-
-        autoplay: {
-            delay: 3000,
-            disableOnInteraction: false,
-            pauseOnMouseEnter: true,
-        },
-
-        navigation: {
-            nextEl: ".hero-section-11 .array-next",
-            prevEl: ".hero-section-11 .array-prev",
-        },
-
-        pagination: {
-            el: ".hero-section-11 .swiper-pagination",
-            clickable: true,
-        },
-    });
-}
        /* ================================
        Brand Slider Js Start
     ================================ */
@@ -1065,7 +1060,7 @@
 
 
   
-  })(jQuery);
+  })(jQuery); // End jQuery
 
 
 

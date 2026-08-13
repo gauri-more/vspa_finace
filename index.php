@@ -186,7 +186,7 @@ require 'header.php';
                 <div class="content">
                     <div class="icon-area">
                         <div class="icon">
-                            <img src="assets/img/home-1/icon/service-icon-01.svg" alt="Gold Loan">
+                            <i class="fa-solid fa-coins" aria-hidden="true"></i>
                         </div>
                         <h3 class="number">01</h3>
                     </div>
@@ -229,7 +229,7 @@ require 'header.php';
                 <div class="content">
                     <div class="icon-area">
                         <div class="icon">
-                            <img src="assets/img/home-1/icon/service-icon-02.svg" alt="Fixed Deposit">
+                            <i class="fa-solid fa-piggy-bank" aria-hidden="true"></i>
                         </div>
                         <h3 class="number">02</h3>
                     </div>

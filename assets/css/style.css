@@ -373,7 +373,17 @@ Responsive
     }
 }
 /* =========================================
-   HERO SLIDER
+    HOME SERVICES
+========================================= */
+
+.service-box-items .content .icon-area .icon i {
+     color: #f2c76b;
+     font-size: 58px;
+     line-height: 1;
+}
+
+/* =========================================
+    HERO SLIDER
 ========================================= */
 
 .hero-11 .hero-height {

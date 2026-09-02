@@ -1,4 +1,14 @@
 
+.offcanvas__wrapper .offcanvas__logo img {
+        padding: 1em;
+        background: #fff;
+    }
+.header-main .main-menu ul li a {
+    font-size: 22px;
+}
+.contact-middle-items .contact-form-box .form-clt textarea {
+    padding-bottom: 16px;
+}
 .footer-widget-wrapper-1 .footer-widget-items .list-area li {
     font-size: 18px;
 }
@@ -84,7 +94,7 @@
     margin-top: 36px;
 }
 .footer-section::before {
-    background: rgb(11 38 100 / 50%);
+    background: rgb(11 38 100 / 89%);
 }
 
 li.contact-place strong {
@@ -331,7 +341,7 @@ Logo
 
 .footer-logo img{
     max-width:180px;
-    margin-bottom:25px;
+    margin-bottom:8px;
 }
 
 /*=========================
@@ -378,12 +388,12 @@ Responsive
 
 .service-box-items .content .icon-area .icon i {
      color: #f2c76b;
-     font-size: 58px;
+     font-size: 75px;
      line-height: 1;
 }
 
 /* =========================================
-    HERO SLIDER
+   HERO SLIDER
 ========================================= */
 
 .hero-11 .hero-height {
@@ -604,6 +614,9 @@ Responsive
 
 /* Mobile */
 @media (max-width: 767px) {
+    .breadcrumb-wrapper .page-heading {
+            padding: 130px 0 50px;
+}
     .whatsapp-float {
         right: 15px;
         bottom: 75px;
@@ -611,8 +624,68 @@ Responsive
         height: 48px;
         font-size: 26px;
     }
+    .section-title .split-title {
+    font-size: 24px;
+}
+.about-left-image-style-3 img {
+    height: auto;
+     object-fit: contain; 
+}
+.about-left-image-style-3 {
+        height: auto;
+    }
+    .section-padding {
+    padding: 40px 0;
+}
+
+
+.pricing-right-content-5 .pricing-box {
+    justify-content: center;
+}
+.pricing-box .icon-items {
+    margin-right: 0em;
+}
+li.contact-place strong {
+    font-size: 20px;
+}
+}
+.pricing-right-content-5 .pricing-box
+ {
+    box-shadow: rgba(0, 0, 0, 0.19) 0px 10px 20px, rgba(0, 0, 0, 0.23) 0px 6px 6px;
+ }
+ .widget-head.footer-logo {
+    background: #fff;
+    padding: 1em;
+    width: 80%;
+}
+.icon-wrapper-style-1 .icon-feature-box .icon i {
+    font-size: 30px;
+    color: #4d5abc;
+}
+.icon-wrapper-style-1 .icon-feature-box:hover .icon i {
+    background-color: var(--theme);
+    color: #fff;
+}
+.about-right-content-style-4 .list-items ul li:not(:last-child) {
+    margin-bottom: 8px;
+}
+.about-right-content-style-4 .list-items {
+    margin-top: 16px;
+}
+.about-right-content-style-4 .about-text {
+    margin-top: 8px;
+}
+.contact-top .icon-box-items-inners .content .title {
+    font-size: 16px;
 }
 @media (max-width: 1300px) {
+    .icon-wrapper-style-1 .icon-feature-box .content h3 {
+    font-size: 22px!important;
+    margin-top: 16px;
+}
+.icon-wrapper-style-1 .icon-feature-box .content p {
+    min-height: 115px;
+}
 .team-box-items-style-4 .content .title {
     font-size: 20px;
 }

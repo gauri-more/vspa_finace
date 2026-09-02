@@ -1,19 +1,20 @@
+
 <?php
 
-if ($_SERVER["REQUEST_METHOD"] != "POST") {
-    header("Location: index.php");
+if ($_SERVER["REQUEST_METHOD"] !== "POST") {
+    header("Location: contact.php", true, 303);
     exit;
 }
 
 // Recipient Email
-$to = "gauriw@innolytic.co";
+$to = "gauriwakchaure1122@gmail.com";
 
 // Form Data
-$name = trim($_POST['name']);
-$email = trim($_POST['email']);
-$phone = trim($_POST['phone']);
-$subject = trim($_POST['subject']);
-$message = trim($_POST['message']);
+$name    = trim($_POST['name'] ?? '');
+$email   = trim($_POST['email'] ?? '');
+$phone   = trim($_POST['phone'] ?? '');
+$subject = trim($_POST['subject'] ?? '');
+$message = trim($_POST['message'] ?? '');
 
 // Validation
 if (
@@ -23,60 +24,51 @@ if (
     empty($subject) ||
     empty($message)
 ) {
-    die("Please fill all required fields.");
+    header("Location: contact.php?form=error", true, 303);
+    exit;
 }
 
 if (!filter_var($email, FILTER_VALIDATE_EMAIL)) {
-    die("Please enter a valid email address.");
+    header("Location: contact.php?form=error", true, 303);
+    exit;
 }
+
+// Prevent header injection
+$name    = str_replace(["\r", "\n"], '', $name);
+$subject = str_replace(["\r", "\n"], '', $subject);
+$email   = str_replace(["\r", "\n"], '', $email);
 
 // Email Subject
 $mail_subject = "New Website Enquiry - " . $subject;
 
 // Email Body
-$mail_body = "
-You have received a new enquiry from your website.
+$mail_body = "You have received a new enquiry from your website.\n\n";
 
------------------------------------------
+$mail_body .= "-----------------------------------------\n\n";
+$mail_body .= "Name    : " . $name . "\n";
+$mail_body .= "Email   : " . $email . "\n";
+$mail_body .= "Phone   : " . $phone . "\n";
+$mail_body .= "Subject : " . $subject . "\n\n";
+$mail_body .= "-----------------------------------------\n\n";
+$mail_body .= "Message:\n\n";
+$mail_body .= $message . "\n\n";
+$mail_body .= "-----------------------------------------\n";
 
-Name    : $name
-
-Email   : $email
-
-Phone   : $phone
-
-Subject : $subject
-
------------------------------------------
-
-Message:
-
-$message
-
------------------------------------------
-";
+// IMPORTANT:
+// Use an email address from your own website domain.
+$from_email = "info@vspafinance.com";
 
 // Headers
 $headers  = "MIME-Version: 1.0\r\n";
 $headers .= "Content-Type: text/plain; charset=UTF-8\r\n";
-$headers .= "From: Website Contact Form <$to>\r\n";
-$headers .= "Reply-To: $email\r\n";
-$headers .= "X-Mailer: PHP/" . phpversion();
+$headers .= "From: VSPA Finance Website <" . $from_email . ">\r\n";
+$headers .= "Reply-To: " . $email . "\r\n";
+$headers .= "X-Mailer: PHP/" . phpversion() . "\r\n";
 
-// Send Mail
-if (mail($to, $mail_subject, $mail_body, $headers)) {
+// The envelope sender must be a real mailbox on the website's authenticated domain.
+$sent = mail($to, $mail_subject, $mail_body, $headers, '-f' . $from_email);
 
-    echo "<script>
-        alert('Thank you! Your enquiry has been sent successfully.');
-        window.location='contact.php';
-    </script>";
-
-} else {
-
-    echo "<script>
-        alert('Sorry! Something went wrong. Please try again.');
-        history.back();
-    </script>";
-
-}
+header('Location: contact.php?form=' . ($sent ? 'success' : 'error'), true, 303);
+exit;
 ?>
+

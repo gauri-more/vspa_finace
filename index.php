@@ -23,7 +23,7 @@ require 'header.php';
                             <span class="hero-eyebrow">For Your Financial Needs</span>
                             <h1>Get Instant <strong>Gold Loan</strong></h1>
                             <p>Quick financial assistance against your gold with attractive interest rates, a simple process, and fast approval.</p>
-                            <a href="contact.php" class="theme-btn">
+                            <a href="goldloan.php" class="theme-btn">
                                 <span class="btn-arrow-left"><i class="fa-solid fa-arrow-up-right" aria-hidden="true"></i></span>
                                 <span class="btn-title">Apply Now</span>
                                 <span class="btn-arrow-right"><i class="fa-solid fa-arrow-up-right" aria-hidden="true"></i></span>
@@ -122,7 +122,7 @@ require 'header.php';
                                     <h2 class="split-title">About VSPA Finance Pvt Ltd.</h2>
                                 </div>
                                 <p class="about-text wow fadeInUp" data-wow-delay=".2s">
-                                    VSPA Finance Ltd Is The Gold Loan Company, Registered Under Reserve Bank Of India. 
+                                    VSPA Finance Pvt. Ltd. Is The Gold Loan Company, Registered Under Reserve Bank Of India. 
                                     We Provide Best Services To Our Customers, Turn Gold Into Cash In Less Duration, 
                                     At Attractive Interest And Rates. Get Quick Sanction And Disbursement About Gold Loan. We Offer Our Customer 
                                     The Best Environment Where They Can Experience Security, Comfort And A Best Place To Get The Loan For Your Valuable Asset.
@@ -131,14 +131,14 @@ require 'header.php';
                                     <ul class="wow fadeInUp" data-wow-delay=".4s">
                                         <li>
                                             <img src="assets/img/home-1/icon/check-icon.svg" alt="img">
-                                           Immediate Section of Gold
+                                           Immediate Sanction of Gold
                                         </li>
                                         <li>
-                                            <img src="assets/img/home-1/icon/check-icon.svg" alt="img">Low Rate intrest
+                                            <img src="assets/img/home-1/icon/check-icon.svg" alt="img">Low Interest Rates
                                         </li>
                                         <li>
                                             <img src="assets/img/home-1/icon/check-icon.svg" alt="img">
-                                            The point of using Lorem Very Little Paperwork
+                                            Minimal Paperwork Required
                                         </li>
                                     </ul>
                                 </div>
@@ -186,13 +186,14 @@ require 'header.php';
                 <div class="content">
                     <div class="icon-area">
                         <div class="icon">
+                            <img src="assets/img/home-1/icon/service-icon-01.svg" alt="Gold Loan">
                             <i class="fa-solid fa-coins" aria-hidden="true"></i>
                         </div>
                         <h3 class="number">01</h3>
                     </div>
 
                     <h3 class="title">
-                        <a href="gold-loan.php">Gold Loan</a>
+                        <a href="goldloan.php">Gold Loan</a>
                     </h3>
 
                     <p>
@@ -201,17 +202,17 @@ require 'header.php';
 
                     <div class="list-items">
                         <span>
-                            <img src="assets/img/home-1/icon/service-check-icon.svg" alt="">
+                            <img src="assets/img/home-1/icon/service-check-icon.svg" alt="check icon">
                             Instant Loan Approval
                         </span>
 
                         <span>
-                            <img src="assets/img/home-1/icon/service-check-icon.svg" alt="">
+                            <img src="assets/img/home-1/icon/service-check-icon.svg" alt="check icon">
                             Safe Gold Storage
                         </span>
                     </div>
 
-                    <a href="gold-loan.php" class="theme-btn">
+                    <a href="goldloan.php" class="theme-btn">
                         <span class="btn-arrow-left"><i class="fa-solid fa-arrow-up-right"></i></span>
                         <span class="btn-title">Read More</span>
                         <span class="btn-arrow-right"><i class="fa-solid fa-arrow-up-right"></i></span>
@@ -230,12 +231,13 @@ require 'header.php';
                     <div class="icon-area">
                         <div class="icon">
                             <i class="fa-solid fa-piggy-bank" aria-hidden="true"></i>
+                            <img src="assets/img/home-1/icon/service-icon-02.svg" alt="Fixed Deposit">
                         </div>
                         <h3 class="number">02</h3>
                     </div>
 
                     <h3 class="title">
-                        <a href="fixed-deposit.php">Fixed Deposit</a>
+                        <a href="debenture.php">Fixed Deposit</a>
                     </h3>
 
                     <p>
@@ -244,17 +246,17 @@ require 'header.php';
 
                     <div class="list-items">
                         <span>
-                            <img src="assets/img/home-1/icon/service-check-icon.svg" alt="">
+                            <img src="assets/img/home-1/icon/service-check-icon.svg" alt="check icon">
                             Attractive Interest Rates
                         </span>
 
                         <span>
-                            <img src="assets/img/home-1/icon/service-check-icon.svg" alt="">
+                            <img src="assets/img/home-1/icon/service-check-icon.svg" alt="check icon">
                             Guaranteed Returns
                         </span>
                     </div>
 
-                    <a href="fixed-deposit.php" class="theme-btn">
+                    <a href="debenture.php" class="theme-btn">
                         <span class="btn-arrow-left"><i class="fa-solid fa-arrow-up-right"></i></span>
                         <span class="btn-title">Read More</span>
                         <span class="btn-arrow-right"><i class="fa-solid fa-arrow-up-right"></i></span>
@@ -295,7 +297,7 @@ require 'header.php';
             <section class="testimonial-section-3 section-padding fix bg-cover" style="background-image: url('assets/img/vspa-testinimonial-bg.jpg');">
                 <div class="container">
                     <div class="section-title text-center">
-                        <span class="sub-title text-white sub-title tz-sub-tilte tz-sub-anim tx-subTitle justify-content-center"><img src="assets/img/sub-title-1.svg" alt="img">Our Testimonials</span>
+                        <span class="sub-title text-white sub-title tz-sub-tilte tz-sub-anim tx-subTitle justify-content-center"><img src="assets/img/sub-title-1.svg" alt="title img">Our Testimonials</span>
                         <h2 class="text-white split-title">What our customers say?</h2>
                        <p class="text-white mt-3 wow fadeInUp">
     Discover why individuals and businesses trust <strong>VSPA Finance Pvt. Ltd.</strong> for reliable financial solutions, transparent processes, and exceptional customer service.
@@ -307,10 +309,10 @@ require 'header.php';
                                 <div class="testimonial-box-items-style-3 mb-0">
                                     <div class="client-info">
                                         <div class="quote-icon">
-                                            <img src="assets/img/home-3/icon/quote-icon.svg" alt="img">
+                                            <img src="assets/img/home-3/icon/quote-icon.svg" alt="quote img">
                                         </div>
                                         <div class="client-img">
-                                            <img src="assets/img/testnimonial-img.jpg" alt="img">
+                                            <img src="assets/img/testnimonial-img.jpg" alt="testi img">
                                         </div>
                                         <div class="client-content">
                                             <span>Vivek</span>
@@ -328,10 +330,10 @@ require 'header.php';
                                 <div class="testimonial-box-items-style-3 mb-0">
                                 <div class="client-info">
                                     <div class="quote-icon">
-                                        <img src="assets/img/home-3/icon/quote-icon.svg" alt="img">
+                                        <img src="assets/img/home-3/icon/quote-icon.svg" alt="quote img">
                                     </div>
                                     <div class="client-img">
-                                        <img src="assets/img/testnimonial-img.jpg" alt="img">
+                                        <img src="assets/img/testnimonial-img.jpg" alt="testie img">
                                     </div>
                                     <div class="client-content">
                                         <span>Amol</span>
@@ -340,8 +342,8 @@ require 'header.php';
                                 </div>
                                     <div class="testimonial-content">
                                    
-                                        <p class="testi-text">"I had choose the vspa gold loan because of getting more 
-                                                    values for grams which is very useful.Interest charges are higher."</p>
+                                       <p class="testi-text">"I chose VSPA Gold Loan for the excellent value they offered for my gold. The process was quick and hassle-free, and the service was very helpful."</p>
+
                                         <h3>“SAFE & RELIABLE INVESTMENT”</h3>
                                     </div>
                                 </div>
@@ -350,10 +352,10 @@ require 'header.php';
                                 <div class="testimonial-box-items-style-3 mb-0">
                                 <div class="client-info">
                                     <div class="quote-icon">
-                                        <img src="assets/img/home-3/icon/quote-icon.svg" alt="img">
+                                        <img src="assets/img/home-3/icon/quote-icon.svg" alt="quote img">
                                     </div>
                                     <div class="client-img">
-                                        <img src="assets/img/testnimonial-img.jpg" alt="img">
+                                        <img src="assets/img/testnimonial-img.jpg" alt=" testen img">
                                     </div>
                                     <div class="client-content">
                                         <span>Mohit </span>
@@ -377,110 +379,139 @@ require 'header.php';
             </section>
 
                 <!-- Faq Section Start -->
-                <section class="faq-section section-padding fix section-bg">
-                    <div class="container">
-                        <div class="row g-4 justify-content-between align-items-center">
-                            <div class="col-xl-5 col-lg-6">
-                                <div class="faq-left-content">
-                                    <div class="section-title mb-0">
-                                        <span class="sub-title sub-title tz-sub-tilte tz-sub-anim tx-subTitle"><img src="assets/img/sub-title-1.svg" alt="img">Our FAQ’s</span>
-                                        <h2 class="split-title">Frequently Asked Questions About Us</h2>
-                                    </div>
-                                    <p class="faq-text wow fadeInUp" data-wow-delay=".2s">
-                                        Collaboratively disintermediate move to impacter compellingly web architectures without installed
-                                    </p>
-                                    <div class="faq-bottom-area wow fadeInUp" data-wow-delay=".4s">
-                                        <div class="icon">
-                                            <img src="assets/img/home-1/icon/faq-icon-01.svg" alt="img">
-                                        </div>
-                                        <div class="content">
-                                            <p>
-                                                <a href="tel:+91 77220 72288">+91 77220 72288</a>
-                                            </p>
-                                           <a href="mailto:vspafinanceltd@gmail.com" class="mail-text">vspafinanceltd@gmail.com</a>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col-xl-6 col-lg-6">
-                                <div class="faq-items-style-1">
-                                   <ul class="accordion-box">
-                                        <!--Block-->
-                                        <li class="accordion block active-block wow fadeInUp" data-wow-delay=".2s">
-                                            <div class="acc-btn active">
-                                                How do I know if I need a consultant?
-                                                <div class="icon fa-regular fa-plus"></div>
-                                            </div>
-                                            <div class="acc-content current">
-                                                <div class="content">
-                                                    <div class="text">
-                                                       Through a combination of data-driven insights and innovative approaches, we work closely with you to develop customized.
-                                                    </div>
-                                                </div>
-                                            </div>
-                                        </li>
-                                        <!--Block-->
-                                        <li class="accordion block wow fadeInUp" data-wow-delay=".4s">
-                                            <div class="acc-btn active">
-                                               What types of consulting services do you offer?
-                                                <div class="icon fa-regular fa-plus"></div>
-                                            </div>
-                                            <div class="acc-content">
-                                                <div class="content">
-                                                    <div class="text">
-                                                        Through a combination of data-driven insights and innovative approaches, we work closely with you to develop customized.
-                                                    </div>
-                                                </div>
-                                            </div>
-                                        </li>
-                                            <!--Block-->
-                                        <li class="accordion block wow fadeInUp" data-wow-delay=".6s">
-                                            <div class="acc-btn active">
-                                              What makes your consulting firm different from others?
-                                                <div class="icon fa-regular fa-plus"></div>
-                                            </div>
-                                            <div class="acc-content">
-                                                <div class="content">
-                                                    <div class="text">
-                                                       Through a combination of data-driven insights and innovative approaches, we work closely with you to develop customized.
-                                                    </div>
-                                                </div>
-                                            </div>
-                                        </li>
-                                        <!--Block-->
-                                        <li class="accordion block wow fadeInUp" data-wow-delay=".8s">
-                                            <div class="acc-btn active">
-                                                What makes your consulting firm different from others?
-                                                <div class="icon fa-regular fa-plus"></div>
-                                            </div>
-                                            <div class="acc-content">
-                                                <div class="content">
-                                                    <div class="text">
-                                                       Through a combination of data-driven insights and innovative approaches, we work closely with you to develop customized.
-                                                    </div>
-                                                </div>
-                                            </div>
-                                        </li>
-                                        <!--Block-->
-                                        <li class="accordion block wow fadeInUp" data-wow-delay=".9s">
-                                            <div class="acc-btn active">
-                                                Who can benefit from your consulting services?
-                                                <div class="icon fa-regular fa-plus"></div>
-                                            </div>
-                                            <div class="acc-content">
-                                                <div class="content">
-                                                    <div class="text">
-                                                       Through a combination of data-driven insights and innovative approaches, we work closely with you to develop customized.
-                                                    </div>
-                                                </div>
-                                            </div>
-                                        </li>
-                                    </ul>
-                                </div>
-                            </div>
+      
+<section class="faq-section section-padding fix section-bg">
+    <div class="container">
+        <div class="row g-4 justify-content-between align-items-center">
+
+            <div class="col-xl-5 col-lg-6">
+                <div class="faq-left-content">
+                    <div class="section-title mb-0">
+                        <span class="sub-title sub-title tz-sub-tilte tz-sub-anim tx-subTitle">
+                            <img src="assets/img/sub-title-1.svg" alt="title img">
+                            Our FAQ’s
+                        </span>
+
+                        <h2 class="split-title">
+                            Frequently Asked Questions About Gold Loans
+                        </h2>
+                    </div>
+
+                    <p class="faq-text wow fadeInUp" data-wow-delay=".2s">
+                        Find answers to common questions about our gold loan services,
+                        eligibility, documents, interest rates, and repayment options.
+                    </p>
+
+                    <div class="faq-bottom-area wow fadeInUp" data-wow-delay=".4s">
+                        <div class="icon">
+                            <img src="assets/img/home-1/icon/faq-icon-01.svg" alt="FAQ">
+                        </div>
+
+                        <div class="content">
+                            <p>
+                                <a href="tel:+917722072288">+91 7722072288</a>
+                            </p>
+
+                            <a href="mailto:vspafinanceltd@gmail.com" class="mail-text">
+                                vspafinanceltd@gmail.com
+                            </a>
                         </div>
                     </div>
-                </section>
+                </div>
+            </div>
+
+            <div class="col-xl-6 col-lg-6">
+                <div class="faq-items-style-1">
+                    <ul class="accordion-box">
+
+                        <!-- Block -->
+                        <li class="accordion block active-block wow fadeInUp" data-wow-delay=".2s">
+                            <div class="acc-btn active">
+                                What is a gold loan?
+                                <div class="icon fa-regular fa-plus"></div>
+                            </div>
+
+                            <div class="acc-content current">
+                                <div class="content">
+                                    <div class="text">
+                                        A secured loan where you pledge gold jewelry, ornaments, or bank-minted coins with a bank or NBFC in exchange for cash. Gold bars, bullion, and ETFs don't qualify.
+                                    </div>
+                                </div>
+                            </div>
+                        </li>
+
+                        <!-- Block -->
+                        <li class="accordion block wow fadeInUp" data-wow-delay=".4s">
+                            <div class="acc-btn active">
+                           How much can I borrow against my gold?
+                                <div class="icon fa-regular fa-plus"></div>
+                            </div>
+
+                            <div class="acc-content">
+                                <div class="content">
+                                    <div class="text">
+                                    Under RBI's new tiered LTV framework (effective April 1, 2026), loans up to ₹2.5 lakh qualify for LTV up to 85%, loans between ₹2.5–5 lakh qualify for up to 80%, and loans above ₹5 lakh remain capped at 75%.
+                                    </div>
+                                </div>
+                            </div>
+                        </li>
+
+                        <!-- Block -->
+                        <li class="accordion block wow fadeInUp" data-wow-delay=".6s">
+                            <div class="acc-btn active">
+                               What documents are needed?
+                                <div class="icon fa-regular fa-plus"></div>
+                            </div>
+
+                            <div class="acc-content">
+                                <div class="content">
+                                    <div class="text">
+                                       ID and address proof, photos. For loans under ₹2.5 lakh, there's no mandatory credit appraisal, which speeds up approvals. No CIBIL score is typically required.
+                                    </div>
+                                </div>
+                            </div>
+                        </li>
+
+                        <!-- Block -->
+                        <li class="accordion block wow fadeInUp" data-wow-delay=".8s">
+                            <div class="acc-btn active">
+                                What are the interest rates?
+                                <div class="icon fa-regular fa-plus"></div>
+                            </div>
+
+                            <div class="acc-content">
+                                <div class="content">
+                                    <div class="text">
+                                     Rates broadly range from 8.2% to 24% p.a., varying by lender, loan amount, and tenure.
+                                    </div>
+                                </div>
+                            </div>
+                        </li>
+
+                        <!-- Block -->
+                        <li class="accordion block wow fadeInUp" data-wow-delay=".9s">
+                            <div class="acc-btn active">
+                                How is repayment structured?
+                                <div class="icon fa-regular fa-plus"></div>
+                            </div>
+
+                            <div class="acc-content">
+                                <div class="content">
+                                    <div class="text">
+                                       EMI, bullet repayment (interest monthly, principal at end), or interest-only with principal at closure. Bullet repayment tenures are now capped at 12 months.
+                                    </div>
+                                </div>
+                            </div>
+                        </li>
+
+                    </ul>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
 <?php
 require 'footer.php';
 ?>

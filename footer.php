@@ -1,5 +1,5 @@
 <!-- Footer Section Start -->
-<footer class="footer-section fix bg-cover" style="background-image: url('assets/img/bg-footer.jpg');">
+<footer class="footer-section fix bg-cover" style="background-image: url('assets/img/footer-vspa.jpg');">
 
     <div class="container">
         <div class="footer-widget-wrapper-1">
@@ -24,8 +24,6 @@
                             <div class="social-icon mt-4">
                                 <a href="#"><i class="fab fa-facebook-f"></i></a>
                                 <a href="#"><i class="fab fa-instagram"></i></a>
-                                <!--<a href="#"><i class="fab fa-linkedin-in"></i></a>-->
-                                <!--<a href="#"><i class="fab fa-youtube"></i></a>-->
                             </div>
 
                         </div>
@@ -47,13 +45,13 @@
                             </li>
 
                             <li>
-                                <a href="aboutus.php">
+                                <a href="about.php">
                                     <i class="fa-regular fa-chevrons-right"></i> About Us
                                 </a>
                             </li>
 
                             <li>
-                                <a href="gold-loan.php">
+                                <a href="goldloan.php">
                                     <i class="fa-regular fa-chevrons-right"></i> Gold Loan
                                 </a>
                             </li>
@@ -87,7 +85,7 @@
                                 <i class="fa-regular fa-chevrons-right"></i>
                                 <strong>Hingane</strong><br>
                                 <a href="tel:+917722075577">
-                                    <i class="fa-solid fa-phone"></i> +91 77220 75577
+                                    <i class="fa-solid fa-phone"></i> +917722075577
                                 </a>
                             </li>
 
@@ -95,7 +93,7 @@
                                 <i class="fa-regular fa-chevrons-right"></i>
                                 <strong>Saswad</strong><br>
                                 <a href="tel:+917447447733">
-                                    <i class="fa-solid fa-phone"></i> +91 7447447733
+                                    <i class="fa-solid fa-phone"></i> +917447447733
                                 </a>
                             </li>
 
@@ -103,7 +101,7 @@
                                 <i class="fa-regular fa-chevrons-right"></i>
                                 <strong>Vishrantwadi</strong><br>
                                 <a href="tel:+917774887774">
-                                    <i class="fa-solid fa-phone"></i> +91 7774887774
+                                    <i class="fa-solid fa-phone"></i> +917774887774
                                 </a>
                             </li>
 
@@ -111,7 +109,7 @@
                                 <i class="fa-regular fa-chevrons-right"></i>
                                 <strong>Nanded Phata </strong><br>
                                 <a href="tel:+917722209808">
-                                    <i class="fa-solid fa-phone"></i> +91 7722209808
+                                    <i class="fa-solid fa-phone"></i> +917722209808
                                 </a>
                             </li>
 
@@ -131,7 +129,7 @@
 
                             <li class="mb-3">
                                 <i class="fa-solid fa-phone me-2"></i>
-                                <a href="tel:+917722072288">+91 77220 72288</a>
+                                <a href="tel:+917722072288">+917722072288</a>
                             </li>
 
                             <li class="mb-3">
@@ -178,6 +176,27 @@
 
             </div>
         </div>
+
+<script>
+    setTimeout(function () {
+        closeToast();
+    }, 5000);
+
+    function closeToast() {
+        const toast = document.getElementById('successToast') ||
+                      document.getElementById('errorToast');
+
+        if (toast) {
+            toast.style.opacity = '0';
+            toast.style.transform = 'translate(-50%, -30px)';
+
+            setTimeout(function () {
+                toast.remove();
+            }, 300);
+        }
+    }
+</script>
+
 
         
         <!--<< All JS Plugins >>-->

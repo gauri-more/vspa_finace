@@ -4,11 +4,11 @@ require('header.php');
  ?>
 
                 <!-- Breadcrumb Section Start -->
-                <section class="breadcrumb-wrapper bg-cover fix" style="background-image: url(assets/img/breadcrumb-vspa.jpg);">
+                <section class="breadcrumb-wrapper bg-cover fix" style="background-image: url(assets/img/breadcrumb-image-1.jpg);">
                     <div class="container">
                         <div class="page-heading">
                             <ul class="breadcrumb-list wow fadeInUp">
-                                <li> <i class="fa-solid fa-house"></i><a href="index.html">Home</a></li>
+                                <li> <i class="fa-solid fa-house"></i><a href="index.php">Home</a></li>
                                 <li><i class="fa-solid fa-chevron-right"></i></li>
                                 <li>About Us</li>
                             </ul>
@@ -34,7 +34,7 @@ require('header.php');
                                     <h2 class="split-title">About VSPA Finance Pvt Ltd.</h2>
                                 </div>
                                 <p class="about-text wow fadeInUp" data-wow-delay=".2s">
-                                    VSPA Finance Ltd Is The Gold Loan Company, Registered Under Reserve Bank Of India. 
+                                    VSPA Finance Pvt. Ltd."  Is The Gold Loan Company, Registered Under Reserve Bank Of India. 
                                     We Provide Best Services To Our Customers, Turn Gold Into Cash In Less Duration, 
                                     At Attractive Interest And Rates. Get Quick Sanction And Disbursement About Gold Loan. We Offer Our Customer 
                                     The Best Environment Where They Can Experience Security, Comfort And A Best Place To Get The Loan For Your Valuable Asset.
@@ -43,26 +43,17 @@ require('header.php');
                                     <ul class="wow fadeInUp" data-wow-delay=".4s">
                                         <li>
                                             <img src="assets/img/home-1/icon/check-icon.svg" alt="img">
-                                           Immediate Section of Gold
+                                          Immediate Sanction of Gold
                                         </li>
                                         <li>
-                                            <img src="assets/img/home-1/icon/check-icon.svg" alt="img">Low Rate intrest
+                                            <img src="assets/img/home-1/icon/check-icon.svg" alt="img">Low Interest Rates
                                         </li>
                                         <li>
                                             <img src="assets/img/home-1/icon/check-icon.svg" alt="img">
-                                            The point of using Lorem Very Little Paperwork
+                                            Minimal Paperwork Required
                                         </li>
                                     </ul>
                                 </div>
-                                <!--<a href="about.html" class="theme-btn wow fadeInUp" data-wow-delay=".8s">-->
-                                <!--    <span class="btn-arrow-left"> <i class="fa-solid fa-arrow-up-right"></i> </span>-->
-                                <!--    <span class="btn-title">Read More</span>-->
-                                <!--    <span class="btn-arrow-right"> <i class="fa-solid fa-arrow-up-right"></i> </span>-->
-                                <!--</a>-->
-                       
-                                <!--<div class="about-sm-thumb">-->
-                                <!--    <img src="assets/img/about-gold-loan-img.jpg" alt="img">-->
-                                <!--</div>-->
                             </div>
                         </div>
                     </div>
@@ -129,7 +120,7 @@ require('header.php');
                         <div class="col-xl-4 col-lg-4 col-md-6 col-sm-6 wow fadeInUp" data-wow-delay=".2s">
                             <div class="team-box-items-style-4">
                                 <div class="content">
-                                    <h3 class="title"><a href="team-details.html">Pandurang Gangaram Hagawane</a></h3>
+                                    <h3 class="title">Pandurang Gangaram Hagawane</h3>
                                     <p>Director</p>
                                 </div>
                                 <div class="thumb">
@@ -138,14 +129,6 @@ require('header.php');
                                     <ul class="team-icon d-flex justify-content-center align-items-center">
                                         <li>
                                             <a href="#"><i class="fab fa-facebook-f"></i></a>
-                                        </li>
-                                        <li>
-                                            <a href="#">
-                                                <i class="fab fa-twitter"></i>
-                                            </a>
-                                        </li>
-                                        <li>
-                                            <a href="#"><i class="fab fa-dribbble"></i></a>
                                         </li>
                                         <li>
                                             <a href="#"><i class="fab fa-instagram"></i></a>
@@ -157,7 +140,7 @@ require('header.php');
                         <div class="col-xl-4 col-lg-4 col-md-6 col-sm-6 wow fadeInUp" data-wow-delay=".4s">
                             <div class="team-box-items-style-4">
                                 <div class="content">
-                                    <h3 class="title"><a href="team-details.html">Santosh Pandurang Hagawane</a></h3>
+                                    <h3 class="title">Santosh Pandurang Hagawane</h3>
                                     <p>Director</p>
                                 </div>
                                 <div class="thumb">
@@ -166,14 +149,6 @@ require('header.php');
                                     <ul class="team-icon d-flex justify-content-center align-items-center">
                                         <li>
                                             <a href="#"><i class="fab fa-facebook-f"></i></a>
-                                        </li>
-                                        <li>
-                                            <a href="#">
-                                                <i class="fab fa-twitter"></i>
-                                            </a>
-                                        </li>
-                                        <li>
-                                            <a href="#"><i class="fab fa-dribbble"></i></a>
                                         </li>
                                         <li>
                                             <a href="#"><i class="fab fa-instagram"></i></a>
@@ -185,7 +160,7 @@ require('header.php');
                         <div class="col-xl-4 col-lg-4 col-md-6 col-sm-6 wow fadeInUp" data-wow-delay=".6s">
                             <div class="team-box-items-style-4">
                                 <div class="content">
-                                    <h3 class="title"><a href="team-details.html">Aruna Santosh Hagawane</a></h3>
+                                    <h3 class="title">Aruna Santosh Hagawane</h3>
                                     <p>Director</p>
                                 </div>
                                 <div class="thumb">
@@ -194,14 +169,6 @@ require('header.php');
                                     <ul class="team-icon d-flex justify-content-center align-items-center">
                                         <li>
                                             <a href="#"><i class="fab fa-facebook-f"></i></a>
-                                        </li>
-                                        <li>
-                                            <a href="#">
-                                                <i class="fab fa-twitter"></i>
-                                            </a>
-                                        </li>
-                                        <li>
-                                            <a href="#"><i class="fab fa-dribbble"></i></a>
                                         </li>
                                         <li>
                                             <a href="#"><i class="fab fa-instagram"></i></a>
@@ -232,7 +199,9 @@ require('header.php');
                         </div>
                     </div>
                     <div class="service-content">
-                        <h2><a href="#">Vishrantwadi Branch</a></h2>
+                        <h2><a href="https://www.google.com/maps/search/?api=1&query=Premlok+Plaza+Dharmveer+Sambhaji+Chowk+Near+Banana+Leaf+Hotel+Vishrantwadi+Alandi+Road+Pune+411015"
+                   target="_blank"
+                   rel="noopener noreferrer">Vishrantwadi Branch</a></h2>
                         <p>Providing trusted financial services including Gold Loans, Fixed Deposits, and Loan Assistance with quick approvals and personalized support.</p>
 
                         <h3 class="sub-titles">Services Available</h3>
@@ -256,7 +225,9 @@ require('header.php');
                         </div>
                     </div>
                     <div class="service-content">
-                        <h2><a href="#">Hingane Branch</a></h2>
+                        <h2><a href="https://www.google.com/maps/search/?api=1&query=Chintamani+Vertix+Hingane+Khurda+Sinhgad+Road+Pune+411051"
+                   target="_blank"
+                   rel="noopener noreferrer">Hingane Branch</a></h2>
                         <p>Offering secure financial solutions with transparent processes, competitive interest rates, and dedicated customer support.</p>
 
                         <h3 class="sub-titles">Services Available</h3>
@@ -280,7 +251,9 @@ require('header.php');
                         </div>
                     </div>
                     <div class="service-content">
-                        <h2><a href="#">Nanded Phata Branch</a></h2>
+                        <h2><a href="https://www.google.com/maps/search/?api=1&query=HN-562/3+Nanded+Phata+Near+Nandadeep+Apartment+Pune+411041"
+                   target="_blank"
+                   rel="noopener noreferrer">Nanded Phata Branch</a></h2>
                         <p>Helping customers achieve financial stability through fast loan processing, secure investments, and professional guidance.</p>
 
                         <h3 class="sub-titles">Services Available</h3>
@@ -304,7 +277,9 @@ require('header.php');
                         </div>
                     </div>
                     <div class="service-content">
-                        <h2><a href="#">Saswad Branch</a></h2>
+                        <h2><a href="https://www.google.com/maps/search/?api=1&query=Anand+Plaza+Office+No+9+Near+Reliance+Petrol+Pump+Pune+412301"
+                   target="_blank"
+                   rel="noopener noreferrer">Saswad Branch</a></h2>
                         <p>Serving customers with reliable financial services, instant gold loan processing, and attractive fixed deposit investment options.</p>
 
                         <h3 class="sub-titles">Services Available</h3>
@@ -362,10 +337,13 @@ require('header.php');
                             <div class="list-content">
                                 <h3>Vision</h3>
                                 <div class="line"></div>
+<p>
+    To become a trusted financial partner by providing secure, accessible, and transparent lending solutions that help individuals and businesses achieve their financial goals with confidence.
 
-                                <p>
-                                    Our Vision is our framework that guides our business and everything about it To understand and delight the world, translating everyone’s dream and personality into jewellery, and spread the happiness from it to all.
-                                </p>
+</p>
+                                <!--<p>-->
+                                <!--    Our Vision is our framework that guides our business and everything about it To understand and delight the world, translating everyone’s dream and personality into jewellery, and spread the happiness from it to all.-->
+                                <!--</p>-->
                             </div>
                         </div>
                     </div>
@@ -382,10 +360,11 @@ require('header.php');
                             <div class="list-content">
                                 <h3>Mission</h3>
                                 <div class="line"></div>
-
-                                <p>
-                            Our mission declares our purpose of existence as a company and our objectives. To give every customer much more than what he asks for in terms of quality, selection, value for money and customer service, by understanding local tastes and preferences and innovating.
-                                </p>
+<p>Our mission is to deliver reliable and customer-focused financial services with transparency, competitive terms, simple processes, and responsible lending practices while building long-term trust with our customers.
+</p>
+                            <!--    <p>-->
+                            <!--Our mission declares our purpose of existence as a company and our objectives. To give every customer much more than what he asks for in terms of quality, selection, value for money and customer service, by understanding local tastes and preferences and innovating.-->
+                            <!--    </p>-->
                             </div>
                         </div>
                     </div>

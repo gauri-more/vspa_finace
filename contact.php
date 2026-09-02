@@ -1,7 +1,29 @@
 <?php
-//at top:
-require('header.php'); 
+$form_status = $_GET['form'] ?? '';
+require('header.php');
  ?>
+<?php if ($form_status === 'success' || $form_status === 'error'): ?>
+    <div class="toast-container position-fixed top-0 end-0 p-3" style="z-index: 1100;">
+        <div class="toast border-0 <?php echo $form_status === 'success' ? 'text-bg-success' : 'text-bg-danger'; ?>"
+             role="alert" aria-live="assertive" aria-atomic="true" data-bs-delay="6000">
+            <div class="d-flex">
+                <div class="toast-body">
+                    <?php echo $form_status === 'success'
+                        ? 'Thank you! Your enquiry has been sent successfully.'
+                        : 'Sorry, we could not send your enquiry. Please try again.'; ?>
+                </div>
+                <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast" aria-label="Close"></button>
+            </div>
+        </div>
+    </div>
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            document.querySelectorAll('.toast').forEach(function (toastElement) {
+                bootstrap.Toast.getOrCreateInstance(toastElement).show();
+            });
+        });
+    </script>
+<?php endif; ?>
                 <!-- Breadcrumb Section Start -->
                 <section class="breadcrumb-wrapper bg-cover fix" style="background-image: url(assets/img/contct-breadcrumb.jpg);">
                     <div class="container">
@@ -220,8 +242,8 @@ require('header.php');
                                             <!--<img src="assets/img/inner/contact-icon-01.png" alt="img">-->
                                         </div>
                                         <div class="content">
-                                            <p>Call Us 7/24</p>
-                                            <h3 class="title"><a href="tel:+91 77220 72288">+91 77220 72288</a></h3>
+                                            <p>Call Us 24/7</p>
+                                            <h3 class="title"><a href="tel:+917722072288">+917722072288</a></h3>
                                         </div>
                                     </div>
                                 </div>

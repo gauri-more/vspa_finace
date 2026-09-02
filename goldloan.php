@@ -4,7 +4,7 @@ require('header.php');
  ?>
 
                 <!-- Breadcrumb Section Start -->
-                <section class="breadcrumb-wrapper bg-cover fix" style="background-image: url(assets/img/breadcrumb-vspa.jpg);">
+                <section class="breadcrumb-wrapper bg-cover fix" style="background-image: url(assets/img/breadcrumb-2.jpg);">
                     <div class="container">
                         <div class="page-heading">
                             <ul class="breadcrumb-list wow fadeInUp">
@@ -26,11 +26,12 @@ require('header.php');
                                    <img src="assets/img/home-1/icon/footer-icon-3.svg" alt="img">
                                 </div>
                                 <div class="content">
-                                    <h3>Immediate Section of Gold</h3>
+                                    <h3>Immediate Sanction of Gold</h3>
                                     <div class="line"></div>
-                                    <p>
-                                       VSPA Finance Is Known For Fastest Gold Loan. We Quickly Sanction Your Gold Loan For Your Financial Needs.
-                                    </p>
+                                  <p>
+    VSPA Finance is known for providing fast gold loans. We quickly sanction gold loans to help meet your financial needs.
+</p>
+
                                 </div>
                             </div>
                             <div class="icon-feature-box wow fadeInUp" data-wow-delay=".5s">
@@ -38,11 +39,12 @@ require('header.php');
                                    <img src="assets/img/new-icon/icon2.svg" alt="img">
                                 </div>
                                 <div class="content">
-                                    <h3>Low Rate intrest</h3>
+                                    <h3>Low Rate of Interest</h3>
                                     <div class="line"></div>
-                                    <p>
-                                        With Our Vision To Provide Our Customer With Best Services, We Provide Low Rate Interest On The Gold Loan.
-                                    </p>
+                                   <p>
+    With a vision to provide our customers with the best services, we offer gold loans at competitive interest rates.
+</p>
+
                                 </div>
                             </div>
                             <div class="icon-feature-box wow fadeInUp" data-wow-delay=".5s">
@@ -52,9 +54,10 @@ require('header.php');
                                 <div class="content">
                                     <h3>Very Little Paperwork</h3>
                                     <div class="line"></div>
-                                    <p>
-                                       To Provide Our Customers With Immediate And Secure Gold Loan It's Easy Due To Very Little Paperwork.
-                                    </p>
+                                  <p>
+    We provide our customers with immediate and secure gold loans with minimal paperwork, making the loan process simple and convenient.
+</p>
+
                                 </div>
                             </div>
                         </div>
@@ -67,7 +70,7 @@ require('header.php');
                         <div class="row g-4">
                             <div class="col-xl-6 col-lg-6">
                                 <div class="about-left-thumb-style-4 tp-panel-pin2">
-                                    <img src="assets/img/gold_loan.jpeg" alt="img">
+                                    <img src="assets/img/gold_loan.jpeg" alt="Fast gold sanction icon"  loading="lazy" >
                                 </div>
                             </div>
                             <div class="col-xl-6 col-lg-6">
@@ -76,13 +79,10 @@ require('header.php');
                                         <span class="sub-title sub-title tz-sub-tilte tz-sub-anim tx-subTitle"><img src="assets/img/sub-title-1.svg" alt="img">About Our Company</span>
                                         <h2 class="split-title">Fastest Gold Loan.</h2>
                                     </div>
-                                    <p class="about-text">
-                                        We Provide Our Customer With Fastest And Secure Gold Loan. It's Easy For Us To
-                                        Provide Immediate Loan Due To Our Very Little Paperwork As We Value Our Customer.
-                                        As Soon As The Customer Has Completed The Paper Formality We Provide Them With Immediate Gold Loan.
-                                        We Offer Environment Where 
-                                        You Will Experience Security, Comfort And A Best Place To Get The Loan For Your Valuable Asset.
-                                    </p>
+                                   <p class="about-text">
+    We provide our customers with fast and secure gold loans. With minimal paperwork, we make it easy to access immediate financial assistance while valuing our customers’ time and convenience. As soon as the customer completes the required formalities, we provide an immediate gold loan. We offer a secure and comfortable environment where you can confidently obtain a loan against your valuable assets.
+</p>
+
                                     <div class="list-items">
                                         <ul class="wow fadeInUp" data-wow-delay=".2s">
                                             <li>

@@ -183,8 +183,7 @@
     }, 5000);
 
     function closeToast() {
-        const toast = document.getElementById('successToast') ||
-                      document.getElementById('errorToast');
+        const toast = document.getElementById('contact-notification');
 
         if (toast) {
             toast.style.opacity = '0';

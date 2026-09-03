@@ -185,6 +185,40 @@ li.contact-place  {
 .contact-middle-items .contact-form-box {
     box-shadow: rgba(50, 50, 93, 0.25) 0px 13px 27px -5px, rgba(0, 0, 0, 0.3) 0px 8px 16px -8px;
 }
+
+.contact-notification {
+    position: fixed;
+    top: 24px;
+    left: 50%;
+    z-index: 2000;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    width: min(460px, calc(100% - 32px));
+    padding: 16px 18px;
+    color: #ffffff;
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.22);
+    transform: translateX(-50%);
+}
+
+.contact-notification--success {
+    background: #18794e;
+}
+
+.contact-notification--error {
+    background: #b42318;
+}
+
+.contact-notification__close {
+    margin-left: auto;
+    padding: 0;
+    color: inherit;
+    font-size: 24px;
+    line-height: 1;
+    background: transparent;
+    border: 0;
+    cursor: pointer;
+}
 .service-box-items-style-2 .service-thumb .icon a{
     display:flex;
     align-items:center;

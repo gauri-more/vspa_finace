@@ -3,24 +3,27 @@ $form_status = $_GET['form'] ?? '';
 require('header.php');
  ?>
 <?php if ($form_status === 'success' || $form_status === 'error'): ?>
-    <div class="toast-container position-fixed top-0 end-0 p-3" style="z-index: 1100;">
-        <div class="toast border-0 <?php echo $form_status === 'success' ? 'text-bg-success' : 'text-bg-danger'; ?>"
-             role="alert" aria-live="assertive" aria-atomic="true" data-bs-delay="6000">
-            <div class="d-flex">
-                <div class="toast-body">
-                    <?php echo $form_status === 'success'
-                        ? 'Thank you! Your enquiry has been sent successfully.'
-                        : 'Sorry, we could not send your enquiry. Please try again.'; ?>
-                </div>
-                <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast" aria-label="Close"></button>
-            </div>
-        </div>
+    <div id="contact-notification" class="contact-notification contact-notification--<?php echo $form_status; ?>"
+         role="alert" aria-live="assertive">
+        <span><?php echo $form_status === 'success'
+            ? 'Thank you! Your enquiry has been sent successfully.'
+            : 'Sorry, we could not send your enquiry. Please try again.'; ?></span>
+        <button type="button" class="contact-notification__close" aria-label="Close notification">&times;</button>
     </div>
     <script>
         document.addEventListener('DOMContentLoaded', function () {
-            document.querySelectorAll('.toast').forEach(function (toastElement) {
-                bootstrap.Toast.getOrCreateInstance(toastElement).show();
+            var notification = document.getElementById('contact-notification');
+            if (!notification) {
+                return;
+            }
+
+            notification.querySelector('button').addEventListener('click', function () {
+                notification.remove();
             });
+
+            window.setTimeout(function () {
+                notification.remove();
+            }, 6000);
         });
     </script>
 <?php endif; ?>

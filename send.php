@@ -1,9 +1,23 @@
-
 <?php
 
-if ($_SERVER["REQUEST_METHOD"] !== "POST") {
-    header("Location: contact.php", true, 303);
+// Buffer output and always redirect, even if something above prints/warns unexpectedly.
+ob_start();
+
+function redirect_to($url) {
+    if (ob_get_length()) {
+        ob_end_clean();
+    }
+    header("Location: " . $url, true, 303);
     exit;
+}
+
+// Catch any uncaught runtime error/exception and still send the user back with an error toast.
+set_exception_handler(function () {
+    redirect_to('contact.php?form=error');
+});
+
+if ($_SERVER["REQUEST_METHOD"] !== "POST") {
+    redirect_to('contact.php');
 }
 
 // Recipient Email
@@ -24,13 +38,11 @@ if (
     empty($subject) ||
     empty($message)
 ) {
-    header("Location: contact.php?form=error", true, 303);
-    exit;
+    redirect_to('contact.php?form=error');
 }
 
 if (!filter_var($email, FILTER_VALIDATE_EMAIL)) {
-    header("Location: contact.php?form=error", true, 303);
-    exit;
+    redirect_to('contact.php?form=error');
 }
 
 // Prevent header injection
@@ -65,10 +77,8 @@ $headers .= "From: VSPA Finance Website <" . $from_email . ">\r\n";
 $headers .= "Reply-To: " . $email . "\r\n";
 $headers .= "X-Mailer: PHP/" . phpversion() . "\r\n";
 
-// The envelope sender must be a real mailbox on the website's authenticated domain.
-$sent = mail($to, $mail_subject, $mail_body, $headers, '-f' . $from_email);
+// Suppress warnings (e.g. disabled mail()) so they can't break the redirect.
+$sent = @mail($to, $mail_subject, $mail_body, $headers, '-f' . $from_email);
 
-header('Location: contact.php?form=' . ($sent ? 'success' : 'error'), true, 303);
-exit;
-?>
+redirect_to('contact.php?form=' . ($sent ? 'success' : 'error'));
 

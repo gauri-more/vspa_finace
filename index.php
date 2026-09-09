@@ -68,37 +68,37 @@ require 'header.php';
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
                                 <div class="brand-image">
-                                    <img src="assets/img/logo/vspa-brand1.jpg" alt="img" width="150">
+                                    <img src="assets/img/logo/vspa-brand1.jpg" alt="brand1" width="150">
                                 </div>
                             </div>
                             <div class="swiper-slide">
                                 <div class="brand-image">
-                                    <img src="assets/img/logo/vspa-brand2.jpg" alt="img" width="150">
+                                    <img src="assets/img/logo/vspa-brand2.jpg" alt="brand2" width="150">
                                 </div>
                             </div>
                             <div class="swiper-slide">
                                 <div class="brand-image">
-                                    <img src="assets/img/logo/vspa-brand-3.jpg" alt="img" width="150">
+                                    <img src="assets/img/logo/vspa-brand-3.jpg" alt="brand3" width="150">
                                 </div>
                             </div>
                             <div class="swiper-slide">
                                 <div class="brand-image">
-                                    <img src="assets/img/logo/vspa-brand-4.jpg" alt="img" width="150">
+                                    <img src="assets/img/logo/vspa-brand-4.jpg" alt="brand4" width="150">
                                 </div>
                             </div>
                             <div class="swiper-slide">
                                 <div class="brand-image">
-                                    <img src="assets/img/logo/vspa-brand-5.jpg" alt="img" width="150">
+                                    <img src="assets/img/logo/vspa-brand-5.jpg" alt="brand5" width="150">
                                 </div>
                             </div>
                             <div class="swiper-slide">
                                 <div class="brand-image">
-                                    <img src="assets/img/logo/vspa-brand-6.jpg" alt="img" width="150">
+                                    <img src="assets/img/logo/vspa-brand-6.jpg" alt="brand6" width="150">
                                 </div>
                             </div>
                             <div class="swiper-slide">
                                 <div class="brand-image">
-                                    <img src="assets/img/logo/vspa-brand-7.jpg" alt="img" width="150">
+                                    <img src="assets/img/logo/vspa-brand-7.jpg" alt="brand7" width="150">
                                 </div>
                             </div>
                         </div>
@@ -122,11 +122,12 @@ require 'header.php';
                                     <h2 class="split-title">About VSPA Finance Pvt Ltd.</h2>
                                 </div>
                                 <p class="about-text wow fadeInUp" data-wow-delay=".2s">
-                                    VSPA Finance Pvt. Ltd. Is The Gold Loan Company, Registered Under Reserve Bank Of India. 
-                                    We Provide Best Services To Our Customers, Turn Gold Into Cash In Less Duration, 
-                                    At Attractive Interest And Rates. Get Quick Sanction And Disbursement About Gold Loan. We Offer Our Customer 
-                                    The Best Environment Where They Can Experience Security, Comfort And A Best Place To Get The Loan For Your Valuable Asset.
-                                </p>
+    VSPA Finance Pvt. Ltd. is a gold loan company registered with the Reserve Bank of India.
+    We provide the best services to our customers, helping them turn their gold into cash in less time
+    at attractive interest rates. Get quick sanction and disbursement for your gold loan.
+    We offer our customers a secure, comfortable, and trustworthy environment where they can
+    get the right loan against their valuable assets.
+</p>
                                 <div class="list-items">
                                     <ul class="wow fadeInUp" data-wow-delay=".4s">
                                         <li>
@@ -186,7 +187,7 @@ require 'header.php';
                 <div class="content">
                     <div class="icon-area">
                         <div class="icon">
-                            <img src="assets/img/home-1/icon/service-icon-01.svg" alt="Gold Loan">
+                         
                             <i class="fa-solid fa-coins" aria-hidden="true"></i>
                         </div>
                         <h3 class="number">01</h3>
@@ -231,7 +232,7 @@ require 'header.php';
                     <div class="icon-area">
                         <div class="icon">
                             <i class="fa-solid fa-piggy-bank" aria-hidden="true"></i>
-                            <img src="assets/img/home-1/icon/service-icon-02.svg" alt="Fixed Deposit">
+                        
                         </div>
                         <h3 class="number">02</h3>
                     </div>
@@ -333,7 +334,7 @@ require 'header.php';
                                         <img src="assets/img/home-3/icon/quote-icon.svg" alt="quote img">
                                     </div>
                                     <div class="client-img">
-                                        <img src="assets/img/testnimonial-img.jpg" alt="testie img">
+                                        <img src="assets/img/testnimonial-img.jpg" alt="testi img">
                                     </div>
                                     <div class="client-content">
                                         <span>Amol</span>
@@ -355,7 +356,7 @@ require 'header.php';
                                         <img src="assets/img/home-3/icon/quote-icon.svg" alt="quote img">
                                     </div>
                                     <div class="client-img">
-                                        <img src="assets/img/testnimonial-img.jpg" alt=" testen img">
+                                        <img src="assets/img/testnimonial-img.jpg" alt=" testi img">
                                     </div>
                                     <div class="client-content">
                                         <span>Mohit </span>
@@ -442,7 +443,7 @@ require 'header.php';
 
                         <!-- Block -->
                         <li class="accordion block wow fadeInUp" data-wow-delay=".4s">
-                            <div class="acc-btn active">
+                            <div class="acc-btn">
                            How much can I borrow against my gold?
                                 <div class="icon fa-regular fa-plus"></div>
                             </div>
@@ -458,7 +459,7 @@ require 'header.php';
 
                         <!-- Block -->
                         <li class="accordion block wow fadeInUp" data-wow-delay=".6s">
-                            <div class="acc-btn active">
+                            <div class="acc-btn ">
                                What documents are needed?
                                 <div class="icon fa-regular fa-plus"></div>
                             </div>
@@ -474,7 +475,7 @@ require 'header.php';
 
                         <!-- Block -->
                         <li class="accordion block wow fadeInUp" data-wow-delay=".8s">
-                            <div class="acc-btn active">
+                            <div class="acc-btn ">
                                 What are the interest rates?
                                 <div class="icon fa-regular fa-plus"></div>
                             </div>
@@ -490,7 +491,7 @@ require 'header.php';
 
                         <!-- Block -->
                         <li class="accordion block wow fadeInUp" data-wow-delay=".9s">
-                            <div class="acc-btn active">
+                            <div class="acc-btn ">
                                 How is repayment structured?
                                 <div class="icon fa-regular fa-plus"></div>
                             </div>

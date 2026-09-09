@@ -4,7 +4,7 @@ require('header.php');
  ?>
 
                 <!-- Breadcrumb Section Start -->
-                <section class="breadcrumb-wrapper bg-cover fix" style="background-image: url(assets/img/breadcrumb-image-1.jpg);">
+                <section class="breadcrumb-wrapper bg-cover fix" style="background-image:url(assets/img/breadcrumb-image-1.jpg);">
                     <div class="container">
                         <div class="page-heading">
                             <ul class="breadcrumb-list wow fadeInUp">
@@ -23,7 +23,7 @@ require('header.php');
                     <div class="row g-4 align-items-center">
                         <div class="col-xl-5 col-lg-6 wow fadeInUp" data-wow-delay=".3s">
                             <div class="about-left-image-style-3">
-                                <img data-speed=".8" src="assets/img/about_new.jpg" alt="img">
+                                <img  src="assets/img/about_new.jpg" alt="img">
                             </div>
                         </div>
                         <div class="col-xl-7 col-lg-6">
@@ -34,10 +34,10 @@ require('header.php');
                                     <h2 class="split-title">About VSPA Finance Pvt Ltd.</h2>
                                 </div>
                                 <p class="about-text wow fadeInUp" data-wow-delay=".2s">
-                                    VSPA Finance Pvt. Ltd."  Is The Gold Loan Company, Registered Under Reserve Bank Of India. 
-                                    We Provide Best Services To Our Customers, Turn Gold Into Cash In Less Duration, 
-                                    At Attractive Interest And Rates. Get Quick Sanction And Disbursement About Gold Loan. We Offer Our Customer 
-                                    The Best Environment Where They Can Experience Security, Comfort And A Best Place To Get The Loan For Your Valuable Asset.
+                                   VSPA Finance Pvt. Ltd. is a gold loan company registered with the Reserve Bank of India. 
+                                   We provide the best services to our customers, helping them turn their gold into cash in less time at attractive interest rates.
+                                   Get quick sanction and disbursement for your gold loan.
+                                   We offer our customers a secure, comfortable, and trustworthy environment where they can get the right loan against their valuable assets.
                                 </p>
                                 <div class="list-items">
                                     <ul class="wow fadeInUp" data-wow-delay=".4s">
@@ -71,37 +71,37 @@ require('header.php');
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
                                 <div class="brand-image">
-                                    <img src="assets/img/logo/vspa-brand1.jpg" alt="img" width="150">
+                                    <img src="assets/img/logo/vspa-brand1.jpg" alt="brand1" width="150">
                                 </div>
                             </div>
                             <div class="swiper-slide">
                                 <div class="brand-image">
-                                    <img src="assets/img/logo/vspa-brand2.jpg" alt="img" width="150">
+                                    <img src="assets/img/logo/vspa-brand2.jpg" alt="brand2" width="150">
                                 </div>
                             </div>
                             <div class="swiper-slide">
                                 <div class="brand-image">
-                                    <img src="assets/img/logo/vspa-brand-3.jpg" alt="img" width="150">
+                                    <img src="assets/img/logo/vspa-brand-3.jpg" alt="brand3" width="150">
                                 </div>
                             </div>
                             <div class="swiper-slide">
                                 <div class="brand-image">
-                                    <img src="assets/img/logo/vspa-brand-4.jpg" alt="img" width="150">
+                                    <img src="assets/img/logo/vspa-brand-4.jpg" alt="brand4" width="150">
                                 </div>
                             </div>
                             <div class="swiper-slide">
                                 <div class="brand-image">
-                                    <img src="assets/img/logo/vspa-brand-5.jpg" alt="img" width="150">
+                                    <img src="assets/img/logo/vspa-brand-5.jpg" alt="brand5" width="150">
                                 </div>
                             </div>
                             <div class="swiper-slide">
                                 <div class="brand-image">
-                                    <img src="assets/img/logo/vspa-brand-6.jpg" alt="img" width="150">
+                                    <img src="assets/img/logo/vspa-brand-6.jpg" alt="brand6" width="150">
                                 </div>
                             </div>
                             <div class="swiper-slide">
                                 <div class="brand-image">
-                                    <img src="assets/img/logo/vspa-brand-7.jpg" alt="img" width="150">
+                                    <img src="assets/img/logo/vspa-brand-7.jpg" alt="brand7" width="150">
                                 </div>
                             </div>
                         </div>
@@ -124,16 +124,8 @@ require('header.php');
                                     <p>Director</p>
                                 </div>
                                 <div class="thumb">
-                                    <img src="assets/img/panduranggangaramhagawane.jpg" alt="img">
-                                    <img src="assets/img/panduranggangaramhagawane.jpg" alt="img">
-                                    <ul class="team-icon d-flex justify-content-center align-items-center">
-                                        <li>
-                                            <a href="#"><i class="fab fa-facebook-f"></i></a>
-                                        </li>
-                                        <li>
-                                            <a href="#"><i class="fab fa-instagram"></i></a>
-                                        </li>
-                                    </ul>
+                                    <img src="assets/img/panduranggangaramhagawane.jpg" alt="img" loading="lazy">
+                                    <img src="assets/img/panduranggangaramhagawane.jpg" alt="img" loading="lazy">
                                 </div>
                             </div>
                         </div>
@@ -144,16 +136,9 @@ require('header.php');
                                     <p>Director</p>
                                 </div>
                                 <div class="thumb">
-                                    <img src="assets/img/SantoshpandurangHagawane.jpg" alt="img">
-                                    <img src="assets/img/SantoshpandurangHagawane.jpg" alt="img">
-                                    <ul class="team-icon d-flex justify-content-center align-items-center">
-                                        <li>
-                                            <a href="#"><i class="fab fa-facebook-f"></i></a>
-                                        </li>
-                                        <li>
-                                            <a href="#"><i class="fab fa-instagram"></i></a>
-                                        </li>
-                                    </ul>
+                                    <img src="assets/img/SantoshpandurangHagawane.jpg" alt="img" loading="lazy">
+                                    <img src="assets/img/SantoshpandurangHagawane.jpg" alt="img" loading="lazy">
+                                
                                 </div>
                             </div>
                         </div>
@@ -164,16 +149,9 @@ require('header.php');
                                     <p>Director</p>
                                 </div>
                                 <div class="thumb">
-                                    <img src="assets/img/Arunasantoshhagawane.jpg" alt="img">
-                                    <img src="assets/img/Arunasantoshhagawane.jpg" alt="img">
-                                    <ul class="team-icon d-flex justify-content-center align-items-center">
-                                        <li>
-                                            <a href="#"><i class="fab fa-facebook-f"></i></a>
-                                        </li>
-                                        <li>
-                                            <a href="#"><i class="fab fa-instagram"></i></a>
-                                        </li>
-                                    </ul>
+                                    <img src="assets/img/Arunasantoshhagawane.jpg" alt="img" loading="lazy">
+                                    <img src="assets/img/Arunasantoshhagawane.jpg" alt="img" loading="lazy">
+                               
                                 </div>
                             </div>
                         </div>
@@ -192,8 +170,8 @@ require('header.php');
             <div class="col-xxl-3 col-xl-4 col-lg-4 col-md-6 wow fadeInUp" data-wow-delay=".2s">
                 <div class="service-box-items-style-2 mt-0">
                     <div class="service-thumb">
-                        <img class="hover-img" src="assets/img/VISHRANTWADI.jpg" alt="Vishrantwadi Branch">
-                        <img class="hover-img" src="assets/img/VISHRANTWADI.jpg" alt="Vishrantwadi Branch">
+                        <img class="hover-img" src="assets/img/VISHRANTWADI.jpg" alt="Vishrantwadi Branch" loading="lazy">
+                        <img class="hover-img" src="assets/img/VISHRANTWADI.jpg" alt="Vishrantwadi Branch" loading="lazy">
                         <div class="icon">
                             <i class="fa-solid fa-location-dot"></i>
                         </div>
@@ -244,8 +222,8 @@ require('header.php');
             <div class="col-xxl-3 col-xl-4 col-lg-4 col-md-6 wow fadeInUp" data-wow-delay=".6s">
                 <div class="service-box-items-style-2 mt-0">
                     <div class="service-thumb">
-                        <img class="hover-img" src="assets/img/NanadedFata.jpg" alt="Nanded Phata Branch">
-                        <img class="hover-img" src="assets/img/NanadedFata.jpg" alt="Nanded Phata Branch">
+                        <img class="hover-img" src="assets/img/NanadedFata.jpg" alt="Nanded Phata Branch" loading="lazy">
+                        <img class="hover-img" src="assets/img/NanadedFata.jpg" alt="Nanded Phata Branch" loading="lazy">
                         <div class="icon">
                             <i class="fa-solid fa-location-dot"></i>
                         </div>
@@ -270,8 +248,8 @@ require('header.php');
             <div class="col-xxl-3 col-xl-4 col-lg-4 col-md-6 wow fadeInUp" data-wow-delay=".8s">
                 <div class="service-box-items-style-2 mt-0">
                     <div class="service-thumb">
-                        <img class="hover-img" src="assets/img/saswad.jpg" alt="Saswad Branch">
-                        <img class="hover-img" src="assets/img/saswad.jpg" alt="Saswad Branch">
+                        <img class="hover-img" src="assets/img/saswad.jpg" alt="Saswad Branch" loading="lazy">
+                        <img class="hover-img" src="assets/img/saswad.jpg" alt="Saswad Branch" loading="lazy">
                         <div class="icon">
                              <i class="fa-solid fa-location-dot"></i>
                         </div>
@@ -341,9 +319,6 @@ require('header.php');
     To become a trusted financial partner by providing secure, accessible, and transparent lending solutions that help individuals and businesses achieve their financial goals with confidence.
 
 </p>
-                                <!--<p>-->
-                                <!--    Our Vision is our framework that guides our business and everything about it To understand and delight the world, translating everyone’s dream and personality into jewellery, and spread the happiness from it to all.-->
-                                <!--</p>-->
                             </div>
                         </div>
                     </div>
@@ -362,9 +337,6 @@ require('header.php');
                                 <div class="line"></div>
 <p>Our mission is to deliver reliable and customer-focused financial services with transparency, competitive terms, simple processes, and responsible lending practices while building long-term trust with our customers.
 </p>
-                            <!--    <p>-->
-                            <!--Our mission declares our purpose of existence as a company and our objectives. To give every customer much more than what he asks for in terms of quality, selection, value for money and customer service, by understanding local tastes and preferences and innovating.-->
-                            <!--    </p>-->
                             </div>
                         </div>
                     </div>

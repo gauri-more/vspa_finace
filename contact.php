@@ -1,32 +1,8 @@
 <?php
+require 'header.php';
+
 $form_status = $_GET['form'] ?? '';
-require('header.php');
- ?>
-<?php if ($form_status === 'success' || $form_status === 'error'): ?>
-    <div id="contact-notification" class="contact-notification contact-notification--<?php echo $form_status; ?>"
-         role="alert" aria-live="assertive">
-        <span><?php echo $form_status === 'success'
-            ? 'Thank you! Your enquiry has been sent successfully.'
-            : 'Sorry, we could not send your enquiry. Please try again.'; ?></span>
-        <button type="button" class="contact-notification__close" aria-label="Close notification">&times;</button>
-    </div>
-    <script>
-        document.addEventListener('DOMContentLoaded', function () {
-            var notification = document.getElementById('contact-notification');
-            if (!notification) {
-                return;
-            }
-
-            notification.querySelector('button').addEventListener('click', function () {
-                notification.remove();
-            });
-
-            window.setTimeout(function () {
-                notification.remove();
-            }, 6000);
-        });
-    </script>
-<?php endif; ?>
+?>
                 <!-- Breadcrumb Section Start -->
                 <section class="breadcrumb-wrapper bg-cover fix" style="background-image: url(assets/img/contct-breadcrumb.jpg);">
                     <div class="container">
@@ -41,7 +17,7 @@ require('header.php');
                     </div>
                 </section>
                 <!-- Branches Section Start -->
-<section class="service-section-2 service-style-8 section-bg mb-0 section-padding pt-0">
+<section class="service-section-2 service-style-8 section-bg mb-0 section-padding pt20">
     <div class="container">
 
         <div class="section-title text-center">
@@ -381,9 +357,41 @@ Pune - 412301</h3>
                         </div>
                     </div>
                 </section>
+<?php if ($form_status === 'success' || $form_status === 'error') : ?>
+<div class="toast-notification-wrapper">
+    <div class="toast-notification <?php echo $form_status; ?>" id="contact-toast">
+        <span class="toast-icon">
+            <i class="fa-solid <?php echo $form_status === 'success' ? 'fa-circle-check' : 'fa-circle-exclamation'; ?>"></i>
+        </span>
+        <span class="toast-text">
+            <?php echo $form_status === 'success'
+                ? 'Thank you! Your message has been sent successfully.'
+                : 'Oops! Something went wrong. Please try again.'; ?>
+        </span>
+        <span class="toast-close" onclick="document.getElementById('contact-toast').remove();">&times;</span>
+    </div>
+</div>
+<script>
+    (function () {
+        var toast = document.getElementById('contact-toast');
+        if (!toast) return;
+        requestAnimationFrame(function () {
+            toast.classList.add('show');
+        });
+        setTimeout(function () {
+            toast.classList.remove('show');
+            setTimeout(function () { toast.remove(); }, 2000);
+        }, 5000);
 
+        // Remove ?form=... from the URL without reloading the page.
+        var url = new URL(window.location.href);
+        url.searchParams.delete('form');
+        window.history.replaceState({}, document.title, url.pathname + url.search + url.hash);
+    })();
+</script>
+<?php endif; ?>
          
  <?php
 //at bottom:
-require('footer.php'); 
+require('footer.php');
  ?>

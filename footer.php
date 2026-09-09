@@ -22,8 +22,8 @@
                             </p>
 
                             <div class="social-icon mt-4">
-                                <a href="#"><i class="fab fa-facebook-f"></i></a>
-                                <a href="#"><i class="fab fa-instagram"></i></a>
+                                <a href="https://www.facebook.com/share/1Fm1KRAXxT/"><i class="fab fa-facebook-f"></i></a>
+                                <a href="https://www.instagram.com/vspafinanceltd9?igsi=MWMxbnp4dnEyem04Mg=="><i class="fab fa-instagram"></i></a>
                             </div>
 
                         </div>
@@ -177,26 +177,21 @@
             </div>
         </div>
 
-<script>
-    setTimeout(function () {
-        closeToast();
-    }, 5000);
-
-    function closeToast() {
-        const toast = document.getElementById('contact-notification');
-
-        if (toast) {
-            toast.style.opacity = '0';
-            toast.style.transform = 'translate(-50%, -30px)';
-
-            setTimeout(function () {
-                toast.remove();
-            }, 300);
-        }
-    }
-</script>
-
-
+<?php if (($form_status ?? '') === 'success' || ($form_status ?? '') === 'error'): ?>
+    <div class="toast-container contact-toast-container">
+        <div id="contact-notification" class="toast contact-toast contact-toast--<?php echo $form_status; ?>"
+             role="alert" aria-live="assertive" aria-atomic="true" data-bs-delay="6000">
+            <div class="d-flex align-items-center">
+                <div class="toast-body">
+                    <?php echo $form_status === 'success'
+                        ? 'Thank you! Your enquiry has been sent successfully.'
+                        : 'Sorry, we could not send your enquiry. Please try again.'; ?>
+                </div>
+                <button type="button" class="btn-close me-3" data-bs-dismiss="toast" aria-label="Close"></button>
+            </div>
+        </div>
+    </div>
+<?php endif; ?>
         
         <!--<< All JS Plugins >>-->
         <script src="assets/js/jquery-3.7.1.min.js"></script>
@@ -204,6 +199,11 @@
         <script src="assets/js/viewport.jquery.js"></script>
         <!--<< Bootstrap Js >>-->
         <script src="assets/js/bootstrap.bundle.min.js"></script>
+    <?php if (($form_status ?? '') === 'success' || ($form_status ?? '') === 'error'): ?>
+        <script>
+            bootstrap.Toast.getOrCreateInstance(document.getElementById('contact-notification')).show();
+        </script>
+    <?php endif; ?>
         <!--<< Gsap Min Js >>-->
         <script src="assets/js/gsap.min.js"></script>
         <!--<< ScrollTrigger Min Js >>-->

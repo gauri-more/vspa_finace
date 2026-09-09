@@ -1,44 +1,88 @@
+
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
+
     <!-- Required Meta Tags -->
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <!-- Primary SEO -->
-    <title>VSPA Finance Pvt. Ltd. | Gold Loan, Loan Against Property & Financial Services</title>
+    <title>
+        <?php echo htmlspecialchars($pageTitle ?? 'VSPA Finance Pvt. Ltd. | Financial Services'); ?>
+    </title>
 
-    <meta name="title" content="VSPA Finance Pvt. Ltd. | Gold Loan, Loan Against Property & Financial Services">
-    <meta name="description" content="VSPA Finance Pvt. Ltd. offers secure Gold Loans, Loan Against Property, Business Loans, Personal Loans, and trusted financial solutions with quick approval, competitive interest rates, and transparent services.">
-    <meta name="keywords" content="VSPA Finance, Gold Loan, Loan Against Property, Business Loan, Personal Loan, Financial Services, Gold Finance, Loan Company, Maharashtra">
+    <meta name="description"
+          content="<?php echo htmlspecialchars($pageDescription ?? 'VSPA Finance Pvt. Ltd. provides trusted financial services and loan solutions.'); ?>">
+
     <meta name="author" content="VSPA Finance Pvt. Ltd.">
     <meta name="robots" content="index, follow">
-    <meta name="language" content="English">
 
     <!-- Canonical -->
-    <link rel="canonical" href="https://vspafinance.com/">
+    <link rel="canonical"
+          href="<?php echo htmlspecialchars($pageUrl ?? 'https://vspafinance.com/'); ?>">
 
     <!-- Favicon -->
-    <link rel="icon" type="image/x-icon" href="assets/img/favicon.ico">
-    <link rel="apple-touch-icon" href="assets/img/favicon.ico">
+    <link rel="icon"
+          type="image/x-icon"
+          href="assets/img/favicon.ico">
 
-    <!-- Open Graph / Facebook -->
+    <link rel="apple-touch-icon"
+          href="assets/img/favicon.ico">
+
+    <!-- Open Graph -->
     <meta property="og:type" content="website">
-    <meta property="og:url" content="https://vspafinance.com/index.php">
-    <meta property="og:title" content="VSPA Finance Pvt. Ltd. | Trusted Financial Solutions">
-    <meta property="og:description" content="Fast and secure Gold Loans, Loan Against Property, Business Loans, and financial services tailored to your needs.">
-    <meta property="og:image" content="https://vspafinance.com/assets/img/logo/logo.png">
-    <meta property="og:site_name" content="VSPA Finance Pvt. Ltd.">
 
-    <!-- Twitter -->
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="VSPA Finance Pvt. Ltd.">
-    <meta name="twitter:description" content="Trusted Gold Loans and Financial Services with quick approval and transparent processes.">
-    <meta name="twitter:image" content="https://vspafinance.com/assets/img/logo/logo.png">
+    <meta property="og:url"
+          content="<?php echo htmlspecialchars($pageUrl ?? 'https://vspafinance.com/'); ?>">
+
+    <meta property="og:title"
+          content="<?php echo htmlspecialchars($pageTitle ?? 'VSPA Finance Pvt. Ltd.'); ?>">
+
+    <meta property="og:description"
+          content="<?php echo htmlspecialchars($pageDescription ?? 'Trusted financial services from VSPA Finance Pvt. Ltd.'); ?>">
+
+    <meta property="og:image"
+          content="https://vspafinance.com/assets/img/logo/logo.png">
+
+    <meta property="og:site_name"
+          content="VSPA Finance Pvt. Ltd.">
+
+    <meta property="og:locale"
+          content="en_IN">
+
+    <!-- Twitter / X -->
+    <meta name="twitter:card"
+          content="summary_large_image">
+
+    <meta name="twitter:title"
+          content="<?php echo htmlspecialchars($pageTitle ?? 'VSPA Finance Pvt. Ltd.'); ?>">
+
+    <meta name="twitter:description"
+          content="<?php echo htmlspecialchars($pageDescription ?? 'Trusted financial services from VSPA Finance Pvt. Ltd.'); ?>">
+
+    <meta name="twitter:image"
+          content="https://vspafinance.com/assets/img/logo/logo.png">
 
     <!-- Theme Color -->
     <meta name="theme-color" content="#c89b3c">
+
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "FinancialService",
+        "name": "VSPA Finance Pvt. Ltd.",
+        "url": "https://vspafinance.com/",
+        "logo": "https://vspafinance.com/assets/img/logo/logo.png",
+        "areaServed": {
+            "@type": "Country",
+            "name": "India"
+        }
+    }
+    </script>
 
     <!-- CSS -->
     <link rel="stylesheet" href="assets/css/bootstrap.min.css">
@@ -49,8 +93,11 @@
     <link rel="stylesheet" href="assets/css/swiper-bundle.min.css">
     <link rel="stylesheet" href="assets/css/nice-select.css">
     <link rel="stylesheet" href="assets/css/main.css">
-     <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+
 </head>
+
+
     <body class="body-bg-2">
             <!-- Back To Top Start -->
         <div class="preloader is-loading">
@@ -137,11 +184,11 @@ Pune - 412301
                                 Follow us:
                             </span>
                            <div class="social-icon d-flex align-items-center">
-    <a href="#" aria-label="Facebook">
+    <a href="https://www.facebook.com/share/1Fm1KRAXxT/" aria-label="Facebook">
         <i class="fab fa-facebook-f"></i>
     </a>
 
-    <a href="#" aria-label="Instagram">
+    <a href="https://www.instagram.com/vspafinanceltd9?igsi=MWMxbnp4dnEyem04Mg==" aria-label="Instagram">
         <i class="fab fa-instagram"></i>
     </a>
 </div>
